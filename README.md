@@ -1,1 +1,2 @@
-# spell-checker
+# Spell Checker
+A program which asks the user to type in some text. Your program should then perform a spell check, and print out feedback to the user, so that all misspelled words have stars around them. 
